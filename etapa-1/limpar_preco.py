@@ -20,10 +20,11 @@ def limpar_preco(texto):
     except ValueError:
         return None
 
-assert limpar_preco("R$ 1.899,90") == 1899.9
-assert limpar_preco("R$ 379,90") == 379.9
-assert limpar_preco("R$ 49,00") == 49.0
-assert limpar_preco("  R$ 1.149,00 ") == 1149.0
-assert limpar_preco("R$ 12.499,90") == 12499.9
-assert limpar_preco("Indisponível") is None
-print ("passou")
+if __name__ == "__main__":
+    assert limpar_preco("R$ 1.899,90") == 1899.9
+    assert limpar_preco("R$ 379,90") == 379.9
+    assert limpar_preco("R$ 49,00") == 49.0
+    assert limpar_preco("  R$ 1.149,00 ") == 1149.0
+    assert limpar_preco("R$ 12.499,90") == 12499.9
+    assert limpar_preco("Indisponível") is None
+    print ("passou")

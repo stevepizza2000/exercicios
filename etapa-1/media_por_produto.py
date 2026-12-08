@@ -45,11 +45,11 @@ historico3 = {
     "Monitor 144Hz": [20],
 }
 
+if __name__ == "__main__":
+    assert media_por_produto(historico) == {'SSD 1TB': 389.6, 'RTX 4060': 1949.3}
+    assert media_por_produto({}) == {}
 
-assert media_por_produto(historico) == {'SSD 1TB': 389.6, 'RTX 4060': 1949.3}
-assert media_por_produto({}) == {}
+    assert media_por_produto(historico2) == {}
+    assert media_por_produto(historico3) == {'SSD 1TB': 10, 'RTX 4060': 15, "Monitor 144Hz": 20}
 
-assert media_por_produto(historico2) == {}
-assert media_por_produto(historico3) == {'SSD 1TB': 10, 'RTX 4060': 15, "Monitor 144Hz": 20}
-
-print("Todos os testes passaram!")
+    print("Todos os testes passaram!")

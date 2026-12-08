@@ -33,5 +33,6 @@ historico = {
     "Monitor 144Hz": [],
 }
 
-print(menores_precos(historico))   # {'SSD 1TB': 379.9, 'RTX 4060': 1899.9}
-print(menores_precos({}))          # {}
+if __name__ == "__main__":
+    print(menores_precos(historico))   # {'SSD 1TB': 379.9, 'RTX 4060': 1899.9}
+    print(menores_precos({}))          # {}
